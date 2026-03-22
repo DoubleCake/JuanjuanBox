@@ -1,0 +1,17 @@
+[
+  {
+    "name": "村组干部",
+    "default_greet": "侧",
+    "contacts": [
+      {
+        "name": "文件传输助手",
+        "greet": "手子哥"
+      }
+    ]
+  },
+  {
+    "name": "分组2",
+    "default_greet": "",
+    "contacts": []
+  }
+]

@@ -1,0 +1,9 @@
+pyautogui>=0.9.54
+pyperclip>=1.8.2
+openpyxl>=3.1.2
+# 可选：tkinterdnd2（支持拖拽文件到 Excel 绑定区域）
+# tkinterdnd2>=0.3.0
+# 可选：uiautomation（更可靠地查找微信窗口，仅 Windows）
+# uiautomation>=2.0.18
+# 可选：pygetwindow（查找微信窗口备选方案，仅 Windows）
+# pygetwindow>=0.0.9
